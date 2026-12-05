@@ -1,0 +1,92 @@
+/* FormForge — Settings & Logic, Integrations, Payments screens. Builds on admin.css tokens. */
+
+.wpfsb-inline { display: inline-flex; margin: 0; }
+.wpfsb-section-title { display: flex; align-items: center; gap: 8px; font-size: 18px !important; }
+
+/* ---------- Settings & Logic ---------- */
+.wpfsb-settings .wpfs-card__head .wpfs-card__meta { align-self: center; }
+.wpfsb-title-input { width: 100%; border: 1px dashed transparent !important; background: transparent !important; box-shadow: none !important; padding: 0 4px !important; margin-left: -4px; font: 600 18px/1.3 var(--f-display) !important; color: var(--c-text); min-height: 0 !important; border-radius: 4px; }
+.wpfsb-title-input:hover, .wpfsb-title-input:focus { border-color: var(--c-line-2) !important; outline: none; }
+.wpfsb-notify .wpfs-card__head { background: var(--c-tint); border-radius: var(--r-lg) var(--r-lg) 0 0; padding-bottom: 14px; border-bottom: 1px solid var(--c-line); }
+.wpfsb-notify .wpfs-card__titles p code { margin-left: 6px; font-size: 11px; }
+.wpfsb-tag-btn { font-size: 11px !important; font-family: var(--f-display) !important; text-transform: uppercase; letter-spacing: .04em; color: var(--c-text) !important; }
+.wpfsb-quicktags { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.wpfsb-quicktags .wpfs-chip { border: 0; cursor: pointer; }
+.wpfsb-quicktags .wpfs-chip:hover { background: var(--c-blue-soft); color: var(--c-blue); }
+.wpfs-app textarea.wpfsb-code-area { background: var(--c-tint); font: 500 13px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; min-height: 180px; }
+
+.wpfsb-add-row { width: 100%; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 12px; border: 1px dashed var(--c-line-2); border-radius: var(--r); background: var(--c-tint); color: var(--c-text); font: 600 13px var(--f-body); cursor: pointer; }
+.wpfsb-add-row:hover { background: var(--c-tint-2); border-color: var(--c-text); }
+
+/* Branching rules */
+.wpfsb-rule { border: 1px solid var(--c-line); border-radius: var(--r); padding: 14px; background: var(--c-surface); }
+.wpfsb-rule__if { display: grid; grid-template-columns: auto minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+.wpfsb-rule__badge { display: inline-grid; place-items: center; min-width: 34px; height: 32px; padding: 0 8px; border-radius: 6px; background: var(--c-navy); color: #fff; font: 700 13px var(--f-display); }
+.wpfsb-rule__badge--then { background: var(--c-blue); }
+.wpfsb-rule__pipe { margin: 8px 0 8px 16px; padding: 4px 0 4px 12px; border-left: 2px solid var(--c-line); }
+.wpfsb-rule__then { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: start; }
+.wpfsb-rule__actions { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.wpfsb-action { display: grid; grid-template-columns: auto minmax(0, 220px) minmax(0, 1fr) auto; gap: 8px; align-items: center; width: 100%; padding: 6px 8px; background: var(--c-tint); border-radius: 6px; }
+.wpfsb-action__icon { color: var(--c-blue); display: grid; place-items: center; }
+.wpfsb-rule .wpfs-input, .wpfsb-action .wpfs-input { min-height: 34px !important; padding: 5px 10px !important; font-size: 13px !important; }
+@media (max-width: 900px) { .wpfsb-rule__if, .wpfsb-action { grid-template-columns: 1fr; } }
+
+/* Integrations tab */
+.wpfsb-grid-url { grid-template-columns: minmax(0, 1fr) 200px; }
+@media (max-width: 782px) { .wpfsb-grid-url { grid-template-columns: 1fr; } }
+.wpfsb-panel { padding: 14px; background: var(--c-tint); border-radius: var(--r); }
+.wpfsb-readonly { display: flex; align-items: center; color: var(--c-muted); }
+.wpfsb-map-cell { min-width: 240px; }
+.wpfsb-map-cell .wpfs-input { min-height: 34px !important; padding: 5px 10px !important; font-size: 13px !important; }
+
+/* Aside */
+.wpfsb-mini-list { display: flex; flex-direction: column; gap: 6px; }
+.wpfs-app a.wpfsb-mini { display: flex; align-items: center; gap: 10px; padding: 8px 10px; background: var(--c-tint); border-radius: var(--r); color: var(--c-text); }
+.wpfs-app a.wpfsb-mini:hover { text-decoration: none; background: var(--c-tint-2); }
+.wpfsb-mini strong { flex: 1; font-size: 13px; }
+.wpfsb-mini .wpfs-tile__logo { width: 32px; height: 32px; }
+.wpfsb-throughput { display: flex; justify-content: space-between; align-items: baseline; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--c-line); }
+.wpfsb-throughput strong { font: 700 20px var(--f-display); }
+.wpfsb-taglist { display: flex; flex-direction: column; gap: 4px; max-height: 420px; overflow: auto; }
+.wpfsb-taglist button, .wpfsb-tagmenu button { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 6px 8px; border: 0; border-radius: 6px; background: transparent; text-align: left; cursor: pointer; }
+.wpfsb-taglist button:hover, .wpfsb-tagmenu button:hover { background: var(--c-tint); }
+.wpfsb-taglist span, .wpfsb-tagmenu span { font-size: 11px; color: var(--c-muted); }
+.wpfsb-tagmenu { position: absolute; z-index: 100; width: 280px; max-height: 320px; overflow: auto; padding: 6px; background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--r); box-shadow: var(--shadow-3); font-family: var(--f-body); }
+.wpfsb-tagmenu code { font-family: var(--f-display); font-size: 12px; background: var(--c-tint-2); padding: 1px 6px; border-radius: 4px; }
+
+/* Save bar */
+.wpfsb-savebar__icon { width: 36px; height: 36px; border-radius: 50%; background: var(--c-navy-3); color: #9ccaff; display: grid; place-items: center; flex: none; }
+.wpfsb-savebar__sub { font-size: 12px; color: #8696a9; }
+.wpfsb-savebar__sub [data-dirty-flag] { color: #ffb86b; font-weight: 600; }
+
+/* ---------- Integrations ---------- */
+.wpfsb-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 14px; }
+.wpfsb-chip { padding: 5px 10px; border-radius: 6px; border: 1px solid var(--c-line); background: var(--c-tint); font: 700 12px var(--f-display); color: var(--c-text); cursor: pointer; letter-spacing: .02em; }
+.wpfsb-chip span { color: var(--c-muted); font-weight: 600; }
+.wpfsb-chip.is-active { background: var(--c-navy); border-color: var(--c-navy); color: #fff; }
+.wpfsb-chip.is-active span { color: #b8c6d6; }
+.wpfsb-tile-kv > div { padding: 5px 8px; font-size: 12px; }
+.wpfs-tile--connected .wpfs-tile__logo { background: var(--c-blue-soft); }
+.wpfsb-steps { margin: 0 0 0 18px; padding: 0; display: flex; flex-direction: column; gap: 8px; color: var(--c-muted); font-size: 13px; }
+.wpfsb-steps .wpfs-copy { max-width: 100%; }
+.wpfsb-scopes { display: block; word-break: break-all; white-space: normal; }
+.wpfsb-modal-danger { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 20px; border-top: 1px solid var(--c-line); background: #fffafa; border-radius: 0 0 var(--r-lg) var(--r-lg); flex-wrap: wrap; }
+.wpfs-modal__dialog > form { display: flex; flex-direction: column; min-height: 0; overflow: auto; }
+
+/* ---------- Payments ---------- */
+.wpfsb-envbar { display: flex; align-items: center; gap: 16px; padding: 16px 18px; margin-bottom: 20px; border-radius: var(--r-lg); border: 1px solid var(--c-line); background: var(--c-surface); flex-wrap: wrap; }
+.wpfsb-envbar.is-test { background: #fff8f6; border-color: #ffd2c8; }
+.wpfsb-envbar.is-live { border-left: 4px solid var(--c-green); }
+.wpfsb-envbar__icon { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--c-red-soft); color: var(--c-red); flex: none; }
+.wpfsb-envbar.is-live .wpfsb-envbar__icon { background: var(--c-green-soft); color: var(--c-green); }
+.wpfsb-envbar__body { flex: 1; min-width: 240px; }
+.wpfsb-envbar__body strong { font: 600 16px var(--f-display); }
+.wpfsb-envbar__body p { font-size: 13px; color: var(--c-muted); margin-top: 2px !important; }
+.wpfsb-envbar__toggle { display: flex; align-items: center; gap: 10px; padding: 6px 6px 6px 14px; border: 1px solid var(--c-line); border-radius: 999px; background: var(--c-surface); }
+.wpfsb-envbar__toggle .wpfs-segment { border-radius: 999px; }
+.wpfsb-envbar__toggle .wpfs-segment span { border-radius: 999px; }
+.wpfsb-logo-stripe { background: #635bff !important; color: #fff !important; }
+.wpfsb-logo-zoho { background: #0f766e !important; color: #fff !important; }
+.wpfsb-copy-block { display: flex; width: 100%; justify-content: space-between; }
+.wpfsb-copy-block code { white-space: normal !important; word-break: break-all; text-align: left; }
+.wpfsb-events { margin: 6px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px; }
